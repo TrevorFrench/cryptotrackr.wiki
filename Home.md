@@ -1,6 +1,6 @@
 # cryptotrackr
 
-![cryptotrackr](/man/figures/cryptotrackr.png)
+![cryptotrackr](https://github.com/TrevorFrench/cryptotrackr/blob/main/man/figures/cryptotrackr.png)
 
 ## 📖 Description
 
