@@ -7,9 +7,6 @@
 2.  Functions should be structured as follows:
 
     ``` r
-    #-------------------------------------------------------------------------------
-    #------------------------------PLAIN TEXT DESCRIPTION---------------------------
-    #-------------------------------------------------------------------------------
     #' function_name
     #'
     #' @param param_name all parameters declared and described
