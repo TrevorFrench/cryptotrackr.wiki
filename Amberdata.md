@@ -1,16 +1,14 @@
-# Amberdata
-
 | Logo                                                                  | Name                                   | Code      | cryptotrackr Docs                                                                              | Exchange Docs                    | Source Code                                                                            |
 |-----------------------------------------------------------------------|----------------------------------------|-----------|------------------------------------------------------------------------------------------------|----------------------------------|----------------------------------------------------------------------------------------|
 | ![amberdata](https://www.amberdata.io/hubfs/amberdata_logo_color.svg) | [Amberdata](https://www.amberdata.io/) | amberdata | [📜](https://github.com/TrevorFrench/cryptotrackr/wiki/Amberdata) | [🏢](https://docs.amberdata.io/) | [/R/amberdata.R](https://github.com/TrevorFrench/cryptotrackr/blob/main/R/amberdata.R) |
 
-## Functions:
+# Functions:
 
 amberdata_api_call, amberdata_spot_exchanges, amberdata_spot_pairs, amberdata_market_metrics, amberdata_blockchain_metrics, amberdata_historical_exchange_volume
 
-### amberdata_api_call
+## amberdata_api_call
 
-(url, api_key, method, query)
+### (url, api_key, method, query)
 
 -   Returns data from your Amberdata API call
 
