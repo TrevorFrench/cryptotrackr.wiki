@@ -10,13 +10,13 @@ amberdata_api_call, amberdata_spot_exchanges, amberdata_spot_pairs, amberdata_ma
 
 -   **Parameters:** (url, api_key, method, query)
 
--   url: the url for your Amberdata API call
+    -   url: the url for your Amberdata API call
 
--   api_key: your Amberdata API key
+    -   api_key: your Amberdata API key
 
--   method: "GET" or "POST"
+    -   method: "GET" or "POST"
 
--   query: your query parameters. The default value is NULL.
+    -   query: your query parameters. The default value is NULL.
 
 -   **Returns:** data from your Amberdata API call
 
@@ -33,15 +33,15 @@ exchanges <- amberdata_api_call(url, api_key, method)
 
 -   **Parameters:** (api_key, exchange, pair, include_dates, time_format)
 
--   api_key: your Amberdata API key
+    -   api_key: your Amberdata API key
 
--   exchange: choose a specific exchange or multiple exchanges (comma-separated) rather than all exchanges
+    -   exchange: choose a specific exchange or multiple exchanges (comma-separated) rather than all exchanges
 
--   pair: choose a specific pair or multiple pairs (comma-separated) rather than all pairs
+    -   pair: choose a specific pair or multiple pairs (comma-separated) rather than all pairs
 
--   include_dates: include a start date and an end date along with your data. Default is "false"
+    -   include_dates: include a start date and an end date along with your data. Default is "false"
 
--   time_format: the format to return your times in. Choose from: "milliseconds", "ms", "iso", "iso8601", "hr", and "human_readable". Default is "ms".
+    -   time_format: the format to return your times in. Choose from: "milliseconds", "ms", "iso", "iso8601", "hr", and "human_readable". Default is "ms".
 
 -   **Returns:** a list of spot exchanges and pairs supported on Amberdata with the option of including the dates each one was supported.
 
