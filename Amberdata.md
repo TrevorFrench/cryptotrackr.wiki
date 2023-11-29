@@ -8,7 +8,7 @@ amberdata_api_call, amberdata_spot_exchanges, amberdata_spot_pairs, amberdata_ma
 
 ## amberdata_api_call 
 
--   Parameters: (url, api_key, method, query)
+-   **Parameters:** (url, api_key, method, query)
 
 -   url: the url for your Amberdata API call
 
@@ -18,7 +18,7 @@ amberdata_api_call, amberdata_spot_exchanges, amberdata_spot_pairs, amberdata_ma
 
 -   query: your query parameters. The default value is NULL.
 
--   Returns: data from your Amberdata API call
+-   **Returns:** data from your Amberdata API call
 
 -   The following example passes the API key, the request method, and the url into the function and stores the resulting data in a variable named "exchanges".
 
@@ -29,9 +29,9 @@ method <- "GET"
 exchanges <- amberdata_api_call(url, api_key, method)
 ```
 
-### amberdata_spot_exchanges(api_key, exchange, pair, include_dates, time_format)
+## amberdata_spot_exchanges
 
--   Returns a list of spot exchanges and pairs supported on Amberdata with the option of including the dates each one was supported.
+-   **Parameters:** (api_key, exchange, pair, include_dates, time_format)
 
 -   api_key: your Amberdata API key
 
@@ -42,6 +42,8 @@ exchanges <- amberdata_api_call(url, api_key, method)
 -   include_dates: include a start date and an end date along with your data. Default is "false"
 
 -   time_format: the format to return your times in. Choose from: "milliseconds", "ms", "iso", "iso8601", "hr", and "human_readable". Default is "ms".
+
+-   **Returns:** a list of spot exchanges and pairs supported on Amberdata with the option of including the dates each one was supported.
 
 -   The following example calls the function twice. The first call accepts all defaults and stores the list in a variable named "exchanges". The second call tells the function to only return results related to "gdax" where the currency pair is "1inch_btc" or "ada_usd". It also tells the function to include the dates in "hr" (human readable) format. The response is stored in a list named "gdax".
 
