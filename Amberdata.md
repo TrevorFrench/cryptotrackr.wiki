@@ -2,11 +2,11 @@
 
 | Logo                                                                  | Name                                   | Code      | cryptotrackr Docs                                                                              | Exchange Docs                    | Source Code                                                                            |
 |-----------------------------------------------------------------------|----------------------------------------|-----------|------------------------------------------------------------------------------------------------|----------------------------------|----------------------------------------------------------------------------------------|
-| ![amberdata](https://www.amberdata.io/hubfs/amberdata_logo_color.svg) | [Amberdata](https://www.amberdata.io/) | amberdata | [/docs/amberdata.md](https://github.com/TrevorFrench/cryptotrackr/blob/main/docs/amberdata.md) | [🏢](https://docs.amberdata.io/) | [/R/amberdata.R](https://github.com/TrevorFrench/cryptotrackr/blob/main/R/amberdata.R) |
+| ![amberdata](https://www.amberdata.io/hubfs/amberdata_logo_color.svg) | [Amberdata](https://www.amberdata.io/) | amberdata | [📜](https://github.com/TrevorFrench/cryptotrackr/wiki/Amberdata)](https://github.com/TrevorFrench/cryptotrackr/wiki/Amberdata) | [🏢](https://docs.amberdata.io/) | [/R/amberdata.R](https://github.com/TrevorFrench/cryptotrackr/blob/main/R/amberdata.R) |
 
 ## Functions:
 
-amberdata_api_call, amberdata_spot_exchanges, amberdata_market_metrics, amberdata_blockchain_metrics, amberdata_historical_exchange_volume
+amberdata_api_call, amberdata_spot_exchanges, amberdata_spot_pairs, amberdata_market_metrics, amberdata_blockchain_metrics, amberdata_historical_exchange_volume
 
 ### amberdata_api_call(url, api_key, method, query)
 
@@ -49,6 +49,28 @@ exchanges <- amberdata_api_call(url, api_key, method)
 api_key <- "..."
 exchanges <- amberdata_spot_exchanges(api_key)
 gdax <- amberdata_spot_exchanges(api_key, "gdax", "1inch_btc,ada_usd", "true", "hr")
+```
+
+### amberdata_spot_pairs(api_key, exchange, pair, include_dates, time_format)
+
+-   Returns a list of spot pairs and exchanges supported on Amberdata with the option of including the dates each one was supported.
+
+-   api_key: your Amberdata API key
+
+-   exchange: choose a specific exchange or multiple exchanges (comma-separated) rather than all exchanges
+
+-   pair: choose a specific pair or multiple pairs (comma-separated) rather than all pairs
+
+-   include_dates: include a start date and an end date along with your data. Default is "false"
+
+-   time_format: the format to return your times in. Choose from: "milliseconds", "ms", "iso", "iso8601", "hr", and "human_readable". Default is "ms".
+
+-   The following example calls the function twice. The first call accepts all defaults and stores the list in a variable named "pairs". The second call tells the function to only return results related to "btc_usd". The response is stored in a list named "btc_usd".
+
+``` r
+api_key <- "..."
+pairs <- amberdata_spot_pairs(api_key)
+btc_usd <- amberdata_spot_pairs(api_key, pair = "btc_usd")
 ```
 
 ### amberdata_market_metrics(api_key, symbol)
