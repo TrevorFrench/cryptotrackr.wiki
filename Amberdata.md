@@ -8,7 +8,7 @@ amberdata_api_call, amberdata_spot_exchanges, amberdata_spot_pairs, amberdata_ma
 
 ## amberdata_api_call
 
-### (url, api_key, method, query)
+(url, api_key, method, query)
 
 -   Returns data from your Amberdata API call
 
