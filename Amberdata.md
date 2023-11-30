@@ -4,7 +4,7 @@
 
 # Functions:
 
-amberdata_api_call, amberdata_spot_exchanges, amberdata_spot_pairs, amberdata_market_metrics, amberdata_blockchain_metrics, amberdata_historical_exchange_volume
+amberdata_api_call, amberdata_spot_exchanges, amberdata_spot_pairs, amberdata_spot_references, amberdata_market_metrics, amberdata_blockchain_metrics, amberdata_historical_exchange_volume
 
 ## amberdata_api_call 
 
@@ -75,6 +75,30 @@ gdax <- amberdata_spot_exchanges(api_key, "gdax", "1inch_btc,ada_usd", "true", "
 api_key <- "..."
 pairs <- amberdata_spot_pairs(api_key)
 btc_usd <- amberdata_spot_pairs(api_key, pair = "btc_usd")
+```
+
+## amberdata_spot_references
+
+-   **Parameters:** (api_key, exchange, pair, include_inactive, include_original_references)
+
+    -   api_key: your Amberdata API key
+
+    -   exchange: choose a specific exchange or multiple exchanges (comma-separated) rather than all exchanges
+
+    -   pair: choose a specific pair or multiple pairs (comma-separated) rather than all pairs
+
+    -   include_inactive: If 'True', endpoint returns all pairs, including delisted ones. Default is 'False'.
+
+    -   include_original_reference: If 'True', endpoint returns originalReference. Default is 'False'.
+
+-   **Returns:** a list of reference information for each of the pairs on Amberdata.
+
+-   The following example calls the function twice. The first call accepts all defaults and stores the list in a variable named "reference". The second call tells the function to only return results related to "btc_usd". The response is stored in a list named "btc_usd".
+
+``` r
+api_key <- "..."
+reference <- amberdata_spot_reference(api_key)
+btc_usd <- amberdata_spot_reference(api_key, pair = "btc_usd"
 ```
 
 ## amberdata_market_metrics
