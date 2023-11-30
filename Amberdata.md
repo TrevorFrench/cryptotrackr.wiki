@@ -98,7 +98,7 @@ btc_usd <- amberdata_spot_pairs(api_key, pair = "btc_usd")
 ``` r
 api_key <- "..."
 reference <- amberdata_spot_reference(api_key)
-btc_usd <- amberdata_spot_reference(api_key, pair = "btc_usd"
+btc_usd <- amberdata_spot_reference(api_key, pair = "btc_usd")
 ```
 
 ## amberdata_market_metrics
