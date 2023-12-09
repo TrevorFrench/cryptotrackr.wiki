@@ -10,7 +10,7 @@ binance_us_time, binance_us_signature, binance_us_api_call, binance_us_account_i
 
 ### binance_us_time()
 
--   Returns a timestamp in the format that Binance.US expects
+-   **Returns:** a timestamp in the format that Binance.US expects
 
 -   The following example retrieves the formatted Binance.US time for use in a Binance.US API call and stores it in a variable named "time"
 
