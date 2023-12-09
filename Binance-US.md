@@ -8,7 +8,7 @@
 
 binance_us_time, binance_us_signature, binance_us_api_call, binance_us_account_info, binance_us_recent_trades, binance_us_ping, binance_us_server_time, binance_us_system_status
 
-### binance_us_time()
+### binance_us_time
 
 -   **Returns:** a timestamp in the format that Binance.US expects
 
@@ -18,13 +18,15 @@ binance_us_time, binance_us_signature, binance_us_api_call, binance_us_account_i
 time <- binance_us_time()
 ```
 
-### binance_us_signature(data, secret)
+### binance_us_signature
 
--   Returns your Binance.US signature for use in API calls
+-   **Parameters:** (data, secret)
 
 -   data: your URL encoded query parameters
 
 -   secret: your Binance.US secret key
+
+-   **Returns:** your Binance.US signature for use in API calls
 
 -   The following example retrieves the formatted binance_us_time and puts it into the message data then passes the message data and the secret into the function to retrieve a signature for use in a Binance.US API call
 
@@ -35,9 +37,9 @@ secret <- "..."
 signature <- binance_us_signature(data, secret)
 ```
 
-### binance_us_api_call(url, key, data, secret)
+### binance_us_api_call
 
--   Executes an authenticated API call
+-   **Parameters:** (url, key, data, secret)
 
 -   url: the base url and endpoint followed by '?' for your API call
 
@@ -46,6 +48,8 @@ signature <- binance_us_signature(data, secret)
 -   data: your URL encoded query parameters
 
 -   secret: your Binance.US secret key
+
+-   **Returns:**  an executed and authenticated API call
 
 -   The following example retrieves the formatted binance_us_time and puts it into the message data then passes the message data, the secret, the URL, and the key into the function to execute a Binance.US API call
 
@@ -58,13 +62,15 @@ url <- 'https://api.binance.us/api/v3/account'
 data <- binance_us_api_call(url, key, data, secret)
 ```
 
-### binance_us_account_info(url, key, data, secret)
+### binance_us_account_info
 
--   Returns a list containing information about your account
+-   **Parameters:** (url, key, data, secret)
 
 -   key: your Binance.US API key
 
 -   secret: your Binance.US secret key
+
+-   **Returns:** a list containing information about your account
 
 -   The following example passes the key and the secret into the function and stores the account information in a variable named "account_info"
 
@@ -74,13 +80,15 @@ secret <- "..."
 account_info <- binance_us_account_info(key, secret)
 ```
 
-### binance_us_recent_trades(symbol, limit)
+### binance_us_recent_trades
 
--   Returns a dataframe containing the most recent trades executed for the designated currency pair on Binance.US
+-   **Parameters:** (symbol, limit)
 
 -   symbol: the trading pair for which you wish to retrieve data
 
 -   limit: the number of results to return. The maximum is 1,000.
+
+-   **Returns:** a dataframe containing the most recent trades executed for the designated currency pair on Binance.US
 
 -   The following example passes the symbol "LTCBTC" and the limit of "1000" into the function and stores the recent trades in a variable named "recent_trades"
 
@@ -90,9 +98,9 @@ limit <- '1000'
 recent_trades <- binance_us_recent_trades(symbol, limit)
 ```
 
-### binance_us_ping()
+### binance_us_ping
 
--   Returns a response from the Binance.US API server
+-   **Returns:** a response from the Binance.US API server
 
 -   The following example pings the Binance.US API server and stores the response in a variable named "ping".
 
@@ -100,9 +108,9 @@ recent_trades <- binance_us_recent_trades(symbol, limit)
 ping <- binance_us_ping()
 ```
 
-### binance_us_server_time()
+### binance_us_server_time
 
--   Returns the Binance.US server time
+-   **Returns:** the Binance.US server time
 
 -   The following example gets the Binance.US server time and stores the response in a variable named "server_time".
 
@@ -110,13 +118,15 @@ ping <- binance_us_ping()
 server_time <- binance_us_server_time()
 ```
 
-### binance_us_system_status(key, secret)
+### binance_us_system_status
 
--   Returns the status of the Binance.US API. The response will either be a "0" for normal or a "1" for system maintenance.
+-   **Parameters:** (key, secret)
 
 -   key: your Binance.US API key
 
 -   secret: your Binance.US secret key
+
+-   **Returns:** the status of the Binance.US API. The response will either be a "0" for normal or a "1" for system maintenance.
 
 -   The following example gets the Binance.US system status and stores the response in a variable named "system_status".
 
