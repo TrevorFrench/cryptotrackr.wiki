@@ -2,7 +2,7 @@
 
 | Logo                                                                                                          | Name                                      | Code  | cryptotrackr Docs                                                                      | Exchange Docs                                 | Source Code                                                                    |
 |------------|------------|------------|------------|------------|------------|
-| ![paxos](https://user-images.githubusercontent.com/1294454/27822159-66153620-60ad-11e7-89e7-005f6d7f3de0.jpg) | [Paxos (itBit)](https://paxos.com/itbit/) | paxos | [/docs/paxos.md](https://github.com/TrevorFrench/cryptotrackr/blob/main/docs/paxos.md) | [🏢](https://developer.paxos.com/docs/v2/api) | [/R/paxos.R](https://github.com/TrevorFrench/cryptotrackr/blob/main/R/paxos.R) |
+| ![solana](https://raw.githubusercontent.com/TrevorFrench/cryptotrackr/main/man/figures/solana.png)                                                                                           | [Solana](https://solana.com/)                    | solana             | [📜](https://github.com/TrevorFrench/cryptotrackr/wiki/Solana)         | [🏢](https://docs.solana.com/)                                                                         | [/R/solana.R](https://github.com/TrevorFrench/cryptotrackr/blob/main/R/solana.R)                         |
 
 ## Functions:
 
