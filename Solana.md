@@ -29,18 +29,18 @@ data <- solana_api_call(url, request_body)
 
 ## solana_assemble_key_pair
 
--   **Parameters:** (url)
+-   **Parameters:** (key, pair)
 
-    -   url: the RPC url for your API call
+    -   key: the key for your key pair
+    -   pair: the pair for your key pair
 
-    -   
+-   **Returns:** your key pair if it exists or a blank string if it doesn't exist
 
--   **Returns:** 
-
--   The following example 
+-   The following example returns an empty character.
 
 ``` r
-url <- "https://api.devnet.solana.com"
+limit <- NULL
+limit <- solana_assemble_key_pair('limit', limit)
 ```
 
 ## solana_assemble_list
