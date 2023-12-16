@@ -87,34 +87,40 @@ request_body <- solana_assemble_request_body('2.0', 'null', 'getSignaturesForAdd
 
 ## solana_get_signature_for_address
 
--   **Parameters:** (url)
+-   **Parameters:** (url, address, limit)
 
     -   url: the RPC url for your API call
 
-    -   
+    -   address: the address for which you're retrieving signatures
 
--   **Returns:** 
+    -   limit: maximum transaction signatures to return (between 1 and 1,000). Default is 1,000.
 
--   The following example 
+-   **Returns:** signatures for confirmed transactions that include the given address in their accountKeys list. Returns signatures backwards in time from the provided signature or most recent confirmed block
+
+-   The following example retrieves the signature for the "Vote111111111111111111111111111111111111111" address.
 
 ``` r
 url <- "https://api.devnet.solana.com"
+address <- "Vote111111111111111111111111111111111111111"
+data <- solana_get_signature_for_address(url,address)
 ```
 
 ## solana_get_account_info
 
--   **Parameters:** (url)
+-   **Parameters:** (url, pubkey)
 
     -   url: the RPC url for your API call
 
-    -   
+    -   pubkey: the pubkey for which you're retrieving account info
 
--   **Returns:** 
+-   **Returns:** all information associated with the account of provided Pubkey
 
--   The following example 
+-   The following example returns all information associated with the "vines1vzrYbzLMRdu58ou5XTby4qAqVRLmqo36NKPTg" pubkey.
 
 ``` r
 url <- "https://api.devnet.solana.com"
+pubkey <- "vines1vzrYbzLMRdu58ou5XTby4qAqVRLmqo36NKPTg"
+data <- solana_get_account_info(url, pubkey)
 ```
 
 ## solana_get_block_height
@@ -123,14 +129,13 @@ url <- "https://api.devnet.solana.com"
 
     -   url: the RPC url for your API call
 
-    -   
+-   **Returns:** the current block height of the node
 
--   **Returns:** 
-
--   The following example 
+-   The following example retrieves the block height for the devnet node.
 
 ``` r
 url <- "https://api.devnet.solana.com"
+data <- solana_get_block_height(url)
 ```
 
 ## solana_get_health
