@@ -144,14 +144,13 @@ data <- solana_get_block_height(url)
 
     -   url: the RPC url for your API call
 
-    -   
+-   **Returns:** the current health of the node.
 
--   **Returns:** 
-
--   The following example 
+-   The following example returns the current health of the devnet node.
 
 ``` r
 url <- "https://api.devnet.solana.com"
+data <- solana_get_health(url)
 ```
 
 ## solana_get_version
@@ -160,14 +159,13 @@ url <- "https://api.devnet.solana.com"
 
     -   url: the RPC url for your API call
 
-    -   
+-   **Returns:** the current Solana version running on the node
 
--   **Returns:** 
-
--   The following example 
+-   The following example returns the current Solana version for the devnet node.
 
 ``` r
 url <- "https://api.devnet.solana.com"
+data <- solana_get_version(url)
 ```
 
 ## solana_get_supply
