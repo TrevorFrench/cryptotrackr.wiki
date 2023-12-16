@@ -65,18 +65,24 @@ request_body <- paste('{', body, '}', sep = '')
 
 ## solana_assemble_request_body
 
--   **Parameters:** (url)
+-   **Parameters:** (jsonrpc, id, method, params)
 
-    -   url: the RPC url for your API call
+    -   jsonrpc: the jsonrpc for your request body
 
-    -   
+    -   id: the id for your request body
 
--   **Returns:** 
+    -   method: the method for your request body
 
--   The following example 
+    -   params: the parameters for your request body
+
+-   **Returns:** the request body for your solana API call
+
+-   The following example assembles your request body in preparation for your API call.
 
 ``` r
-url <- "https://api.devnet.solana.com"
+limit <- solana_assemble_key_pair('limit', limit)
+params <- paste('["',address,'", {',limit,'}]', sep = '')
+request_body <- solana_assemble_request_body('2.0', 'null', 'getSignaturesForAddress', params)
 ```
 
 ## solana_get_signature_for_address
