@@ -176,14 +176,13 @@ url <- "https://api.devnet.solana.com"
 
     -   url: the RPC url for your API call
 
-    -   
+-   **Returns:** information about the current supply.
 
--   **Returns:** 
-
--   The following example 
+-   The following example returns information about the current supply.
 
 ``` r
 url <- "https://api.devnet.solana.com"
+data <- solana_get_supply(url)
 ```
 
 ## solana_get_identity
@@ -192,14 +191,13 @@ url <- "https://api.devnet.solana.com"
 
     -   url: the RPC url for your API call
 
-    -   
+-   **Returns:** the identity pubkey for the current node
 
--   **Returns:** 
-
--   The following example 
+-   The following example returns the identity pubkey for the devnet node
 
 ``` r
 url <- "https://api.devnet.solana.com"
+data <- solana_get_identity(url)
 ```
 
 ## solana_get_inflation_rate
@@ -208,14 +206,13 @@ url <- "https://api.devnet.solana.com"
 
     -   url: the RPC url for your API call
 
-    -   
+-   **Returns:** the specific inflation values for the current epoch
 
--   **Returns:** 
-
--   The following example 
+-   The following example returns the inflation values associated with the current epoch
 
 ``` r
 url <- "https://api.devnet.solana.com"
+data <- solana_get_inflation_rate(url)
 ```
 
 ## solana_get_genesis_hash
@@ -224,12 +221,11 @@ url <- "https://api.devnet.solana.com"
 
     -   url: the RPC url for your API call
 
-    -   
+-   **Returns:** the genesis hash
 
--   **Returns:** 
-
--   The following example 
+-   The following example returns the genesis hash
 
 ``` r
 url <- "https://api.devnet.solana.com"
+data <- solana_get_genesis_hash(url)
 ```
