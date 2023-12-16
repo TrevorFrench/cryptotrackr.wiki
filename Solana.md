@@ -26,3 +26,195 @@ request_body <-
   solana_assemble_request_body('"2.0"', 'null', '"getBlockHeight"', NULL)
 data <- solana_api_call(url, request_body)
 ```
+
+## solana_assemble_key_pair
+
+-   **Parameters:** (url)
+
+    -   url: the RPC url for your API call
+
+    -   
+
+-   **Returns:** 
+
+-   The following example 
+
+``` r
+url <- "https://api.devnet.solana.com"
+```
+
+## solana_assemble_list
+
+-   **Parameters:** (url)
+
+    -   url: the RPC url for your API call
+
+    -   
+
+-   **Returns:** 
+
+-   The following example 
+
+``` r
+url <- "https://api.devnet.solana.com"
+```
+
+## solana_assemble_request_body
+
+-   **Parameters:** (url)
+
+    -   url: the RPC url for your API call
+
+    -   
+
+-   **Returns:** 
+
+-   The following example 
+
+``` r
+url <- "https://api.devnet.solana.com"
+```
+
+## solana_get_signature_for_address
+
+-   **Parameters:** (url)
+
+    -   url: the RPC url for your API call
+
+    -   
+
+-   **Returns:** 
+
+-   The following example 
+
+``` r
+url <- "https://api.devnet.solana.com"
+```
+
+## solana_get_account_info
+
+-   **Parameters:** (url)
+
+    -   url: the RPC url for your API call
+
+    -   
+
+-   **Returns:** 
+
+-   The following example 
+
+``` r
+url <- "https://api.devnet.solana.com"
+```
+
+## solana_get_block_height
+
+-   **Parameters:** (url)
+
+    -   url: the RPC url for your API call
+
+    -   
+
+-   **Returns:** 
+
+-   The following example 
+
+``` r
+url <- "https://api.devnet.solana.com"
+```
+
+## solana_get_health
+
+-   **Parameters:** (url)
+
+    -   url: the RPC url for your API call
+
+    -   
+
+-   **Returns:** 
+
+-   The following example 
+
+``` r
+url <- "https://api.devnet.solana.com"
+```
+
+## solana_get_version
+
+-   **Parameters:** (url)
+
+    -   url: the RPC url for your API call
+
+    -   
+
+-   **Returns:** 
+
+-   The following example 
+
+``` r
+url <- "https://api.devnet.solana.com"
+```
+
+## solana_get_supply
+
+-   **Parameters:** (url)
+
+    -   url: the RPC url for your API call
+
+    -   
+
+-   **Returns:** 
+
+-   The following example 
+
+``` r
+url <- "https://api.devnet.solana.com"
+```
+
+## solana_get_identity
+
+-   **Parameters:** (url)
+
+    -   url: the RPC url for your API call
+
+    -   
+
+-   **Returns:** 
+
+-   The following example 
+
+``` r
+url <- "https://api.devnet.solana.com"
+```
+
+## solana_get_inflation_rate
+
+-   **Parameters:** (url)
+
+    -   url: the RPC url for your API call
+
+    -   
+
+-   **Returns:** 
+
+-   The following example 
+
+``` r
+url <- "https://api.devnet.solana.com"
+```
+
+## solana_get_genesis_hash
+
+-   **Parameters:** (url)
+
+    -   url: the RPC url for your API call
+
+    -   
+
+-   **Returns:** 
+
+-   The following example 
+
+``` r
+url <- "https://api.devnet.solana.com"
+```
