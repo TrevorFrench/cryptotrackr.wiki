@@ -45,18 +45,22 @@ limit <- solana_assemble_key_pair('limit', limit)
 
 ## solana_assemble_list
 
--   **Parameters:** (url)
+-   **Parameters:** (character_vector)
 
-    -   url: the RPC url for your API call
+    -   character_vector: the character vector used to create the config object
 
-    -   
+-   **Returns:** your config object
 
--   **Returns:** 
-
--   The following example 
+-   The following example returns a request body as defined by specified parameters in preparation for an API call.
 
 ``` r
-url <- "https://api.devnet.solana.com"
+jsonrpc <- solana_assemble_key_pair('jsonrpc', jsonrpc)
+id <- solana_assemble_key_pair('id', id)
+method <- solana_assemble_key_pair('method', method)
+params <- solana_assemble_key_pair('params', params)
+character_vector <- c(jsonrpc, id, method, params)
+body <- solana_assemble_list(character_vector)
+request_body <- paste('{', body, '}', sep = '')
 ```
 
 ## solana_assemble_request_body
