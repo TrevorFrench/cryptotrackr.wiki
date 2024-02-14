@@ -271,6 +271,6 @@ data <- solana_get_slot(url)
 
 ``` r
 url <- "https://api.devnet.solana.com"
-slot <- solana_get_slot(URL)
+slot <- solana_get_slot(url)
 data <- solana_get_block(url, slot)
 ```
