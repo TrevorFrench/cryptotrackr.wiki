@@ -6,7 +6,7 @@
 
 ## Functions:
 
-solana_api_call, solana_assemble_key_pair, solana_assemble_list, solana_assemble_request_body, solana_get_signature_for_address, solana_get_account_info, solana_get_block_height, solana_get_health, solana_get_version, solana_get_supply, solana_get_identity, solana_get_inflation_rate, solana_get_genesis_hash
+solana_api_call, solana_assemble_key_pair, solana_assemble_list, solana_assemble_request_body, solana_get_signature_for_address, solana_get_account_info, solana_get_block_height, solana_get_health, solana_get_version, solana_get_supply, solana_get_identity, solana_get_inflation_rate, solana_get_genesis_hash, solana_get_recent_prioritization_fees, solana_get_slot, solana_get_block
 
 ## solana_api_call 
 
@@ -226,4 +226,51 @@ data <- solana_get_inflation_rate(url)
 ``` r
 url <- "https://api.devnet.solana.com"
 data <- solana_get_genesis_hash(url)
+```
+
+## solana_get_recent_prioritization_fees
+
+-   **Parameters:** (url)
+
+    -   url: the RPC url for your API call
+
+-   **Returns:** a list of prioritization fees from recent blocks.
+
+-   The following example returns recent prioritization fees
+
+``` r
+url <- "https://api.devnet.solana.com"
+data <- solana_get_recent_prioritization_fees(url)
+```
+
+## solana_get_slot
+
+-   **Parameters:** (url)
+
+    -   url: the RPC url for your API call
+
+-   **Returns:** the slot that has reached the given or default commitment level.
+
+-   The following example returns the slot that has reached the given or default commitment level
+
+``` r
+url <- "https://api.devnet.solana.com"
+data <- solana_get_slot(url)
+```
+
+## solana_get_block
+
+-   **Parameters:** (url)
+
+    -   url: the RPC url for your API call
+    -   slot: slot number, as u64 integer
+
+-   **Returns:** identity and transaction information about a confirmed block in the ledger.
+
+-   The following example returns the identity and transaction information about a confirmed block associated with the specified slot.
+
+``` r
+url <- "https://api.devnet.solana.com"
+slot <- solana_get_slot(URL)
+data <- solana_get_block(url, slot)
 ```
